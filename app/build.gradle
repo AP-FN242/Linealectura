@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.apfn242.linealectura'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.apfn242.linealectura"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
